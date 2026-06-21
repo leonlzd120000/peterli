@@ -1,0 +1,4 @@
+interface:
+  display_name: "Peter Li Balance Notion"
+  short_description: "Track Peter Li balance changes in Notion"
+  default_prompt: "Record a Peter Li balance deduction or recharge in Notion and return the latest balance."
